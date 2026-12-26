@@ -971,7 +971,7 @@
     <value>Variáveis suportadas: {0} e outras como {1}, etc.</value>
   </data>
   <data name="ClipboardUpload" xml:space="preserve">
-    <value>Clipboard envio</value>
+    <value>Envio pela área de transferência</value>
   </data>
   <data name="ClipboardUploadWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1013,7 +1013,7 @@
     <value>Valor</value>
   </data>
   <data name="CustomUploaderSettingsWindow_AllRemoved" xml:space="preserve">
-    <value>Todos os carregadores personalizados foram removidos.</value>
+    <value>Todos os uploaders personalizados foram removidos.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Arguments" xml:space="preserve">
     <value>Argumentos</value>
@@ -1040,7 +1040,7 @@
     <value>Limpar tudo...</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ClearConfirmation" xml:space="preserve">
-    <value>Remover todos os carregadores personalizados?</value>
+    <value>Remover todos os uploaders personalizados?</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Close" xml:space="preserve">
     <value>Fechar</value>
@@ -1052,7 +1052,7 @@
     <value>Crie um uploader personalizado ou importe um arquivo .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Carregador personalizado do ShareX</value>
+    <value>Uploader personalizado do ShareX</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL de exclusão</value>
@@ -1070,7 +1070,7 @@
     <value>Nomes duplicados não são permitidos.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Duplicated" xml:space="preserve">
-    <value>O carregador personalizado foi duplicado.</value>
+    <value>O uploader personalizado foi duplicado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Endpoint" xml:space="preserve">
     <value>Endpoint</value>
@@ -1088,13 +1088,13 @@
     <value>Exportar tudo...</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ExportAllDialogTitle" xml:space="preserve">
-    <value>Exportar todos os carregadores personalizados</value>
+    <value>Exportar todos os uploaders personalizados</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ExportDialogTitle" xml:space="preserve">
-    <value>Exportar carregador personalizado</value>
+    <value>Exportar uploader personalizado</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ExportedCount" xml:space="preserve">
-    <value>{0} carregador(es) personalizado(s) exportado(s).</value>
+    <value>{0} uploader(s) personalizado(s) exportado(s).</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ExportedOne" xml:space="preserve">
     <value>{0} exportado.</value>
@@ -1127,10 +1127,10 @@
     <value>Importar...</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ImportDialogTitle" xml:space="preserve">
-    <value>Importar carregadores personalizados</value>
+    <value>Importar uploaders personalizados</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ImportedCount" xml:space="preserve">
-    <value>{0} carregador(es) personalizado(s) importado(s).</value>
+    <value>{0} uploader(s) personalizado(s) importado(s).</value>
   </data>
   <data name="CustomUploaderSettingsWindow_JSONPathResponseValue" xml:space="preserve">
     <value>Valor de resposta JSONPath</value>
@@ -1151,7 +1151,7 @@
     <value>Novo</value>
   </data>
   <data name="CustomUploaderSettingsWindow_NewCreated" xml:space="preserve">
-    <value>Novo carregador personalizado criado.</value>
+    <value>Novo uploader personalizado criado.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_NoAdditionalBodyFields" xml:space="preserve">
     <value>Esse tipo de corpo não possui campos adicionais.</value>
@@ -1175,7 +1175,7 @@
     <value>Remover uploader selecionado</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Removed" xml:space="preserve">
-    <value>O carregador personalizado foi removido.</value>
+    <value>O uploader personalizado foi removido.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Request" xml:space="preserve">
     <value>Solicitação</value>
@@ -1211,10 +1211,10 @@
     <value>Pesquisar uploaders</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SelectToExport" xml:space="preserve">
-    <value>Selecione um carregador personalizado para exportar.</value>
+    <value>Selecione um uploader personalizado para exportar.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_SelectUploaderToEdit" xml:space="preserve">
-    <value>Selecione um carregador para editar</value>
+    <value>Selecione um uploader para editar</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Test" xml:space="preserve">
     <value>Teste</value>
@@ -1265,10 +1265,10 @@
     <value>Atualizar pasta...</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UpdateFolderDialogTitle" xml:space="preserve">
-    <value>Atualizar pasta de carregadores personalizados</value>
+    <value>Atualizar pasta de uploaders personalizados</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UpdatedCount" xml:space="preserve">
-    <value>{0} arquivo(s) de carregador personalizado atualizado(s).</value>
+    <value>{0} arquivo(s) de uploader personalizado atualizado(s).</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploadedFile" xml:space="preserve">
     <value>Arquivo enviado</value>
@@ -1277,10 +1277,10 @@
     <value>Nome do arquivo enviado</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploaderCount" xml:space="preserve">
-    <value>{0} carregador</value>
+    <value>{0} uploader</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploaderCountPlural" xml:space="preserve">
-    <value>{0} carregadores</value>
+    <value>{0} uploaders</value>
   </data>
   <data name="CustomUploaderSettingsWindow_UploaderLibrary" xml:space="preserve">
     <value>Biblioteca de uploaders</value>
@@ -1418,7 +1418,7 @@
     <value>Falha no registro de atalho</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_Unable_to_register_hotkey" xml:space="preserve">
-    <value>Não foi possivel registrar {0}:
+    <value>Não foi possível registrar {0}:
 
 {1}
 
@@ -1560,7 +1560,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Barra de ferramentas de ações</value>
   </data>
   <data name="MainMenuBuilder_AddWorkflowsFromHotkeySettings" xml:space="preserve">
-    <value>Adicionar fluxos de trabalho a partir das definições de teclas de atalho...</value>
+    <value>Adicionar fluxos de trabalho a partir das configurações de teclas de atalho...</value>
   </data>
   <data name="MainMenuBuilder_AfterCaptureTasks" xml:space="preserve">
     <value>Tarefas após a captura</value>
@@ -1578,7 +1578,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Aparador de GIFs animados...</value>
   </data>
   <data name="MainMenuBuilder_ApplicationSettings" xml:space="preserve">
-    <value>Definições da aplicação...</value>
+    <value>Configurações do aplicativo...</value>
   </data>
   <data name="MainMenuBuilder_AutoCapture" xml:space="preserve">
     <value>Capturar automaticamente</value>
@@ -1605,13 +1605,13 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Copiar</value>
   </data>
   <data name="MainMenuBuilder_CustomUploaderSettings" xml:space="preserve">
-    <value>Definições do carregador personalizado...</value>
+    <value>Configurações do uploader personalizado...</value>
   </data>
   <data name="MainMenuBuilder_Debug" xml:space="preserve">
     <value>Depuração</value>
   </data>
   <data name="MainMenuBuilder_DestinationSettings" xml:space="preserve">
-    <value>Definições de destino...</value>
+    <value>Configurações de destino...</value>
   </data>
   <data name="MainMenuBuilder_Destinations" xml:space="preserve">
     <value>Destinos</value>
@@ -1656,7 +1656,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Histórico</value>
   </data>
   <data name="MainMenuBuilder_HotkeySettings" xml:space="preserve">
-    <value>Definições de teclas de atalho...</value>
+    <value>Configurações de teclas de atalho...</value>
   </data>
   <data name="MainMenuBuilder_IconConverter" xml:space="preserve">
     <value>Conversor de ícones...</value>
@@ -1725,7 +1725,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Novo</value>
   </data>
   <data name="MainMenuBuilder_NoImageEffectPresets" xml:space="preserve">
-    <value>Sem predefinições de efeitos de imagem</value>
+    <value>Sem padrões de efeitos de imagem</value>
   </data>
   <data name="MainMenuBuilder_NoWindowsFound" xml:space="preserve">
     <value>Nenhuma janela encontrada</value>
@@ -1770,16 +1770,16 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Seletor de cores da tela</value>
   </data>
   <data name="MainMenuBuilder_ScreenRecording" xml:space="preserve">
-    <value>Gravação de ecrã...</value>
+    <value>Gravação de tela...</value>
   </data>
   <data name="MainMenuBuilder_ScreenRecordingGif" xml:space="preserve">
-    <value>Gravação de ecrã (GIF)...</value>
+    <value>Gravação de tela (GIF)...</value>
   </data>
   <data name="MainMenuBuilder_ScreenshotDelayJustOnce" xml:space="preserve">
     <value>Apenas uma vez</value>
   </data>
   <data name="MainMenuBuilder_ScreenshotsFolder" xml:space="preserve">
-    <value>Pasta de capturas de ecrã...</value>
+    <value>Pasta de capturas de tela...</value>
   </data>
   <data name="MainMenuBuilder_ScrollingCapture" xml:space="preserve">
     <value>Captura com deslocamento...</value>
@@ -1791,7 +1791,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Mostrar cursor</value>
   </data>
   <data name="MainMenuBuilder_ShowDebugLog" xml:space="preserve">
-    <value>Mostrar registo de depuração...</value>
+    <value>Mostrar registro de depuração...</value>
   </data>
   <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
     <value>Mostrar ShareX</value>
@@ -1803,7 +1803,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Configuração de tarefas</value>
   </data>
   <data name="MainMenuBuilder_TestFileUpload" xml:space="preserve">
-    <value>Testar carregamento de ficheiro</value>
+    <value>Testar upload de arquivo</value>
   </data>
   <data name="MainMenuBuilder_TestImageUpload" xml:space="preserve">
     <value>Testar carregamento de imagem</value>
@@ -1905,16 +1905,16 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Deseja realmente excluir este item remotamente?</value>
   </data>
   <data name="MainWindow_DeleteSelectedFile" xml:space="preserve">
-    <value>Eliminar ficheiro selecionado...</value>
+    <value>Excluir arquivo selecionado...</value>
   </data>
   <data name="MainWindow_DeleteSelectedItem" xml:space="preserve">
-    <value>Eliminar item selecionado</value>
+    <value>Excluir item selecionado</value>
   </data>
   <data name="MainWindow_DeletionUrl" xml:space="preserve">
     <value>URL de exclusão</value>
   </data>
   <data name="MainWindow_DownloadSelectedUrl" xml:space="preserve">
-    <value>Transferir URL selecionado</value>
+    <value>Baixar URL selecionada</value>
   </data>
   <data name="MainWindow_EditImage" xml:space="preserve">
     <value>Editar imagem</value>
@@ -1929,16 +1929,16 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Arquivo</value>
   </data>
   <data name="MainWindow_FileName" xml:space="preserve">
-    <value>Nome do ficheiro</value>
+    <value>Nome do arquivo</value>
   </data>
   <data name="MainWindow_FileNameWithExtension" xml:space="preserve">
-    <value>Nome do ficheiro com extensão</value>
+    <value>Nome do arquivo com extensão</value>
   </data>
   <data name="MainWindow_FilePath" xml:space="preserve">
     <value>Local do arquivo</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Os ficheiros largados aqui serão carregados pelo ShareX.</value>
+    <value>Os arquivos soltos aqui serão enviados pelo ShareX.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Pasta</value>
@@ -2001,10 +2001,10 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Fixar na tela</value>
   </data>
   <data name="MainWindow_ReleaseToUploadFiles" xml:space="preserve">
-    <value>Largue para carregar ficheiros</value>
+    <value>Solte para enviar arquivos</value>
   </data>
   <data name="MainWindow_ReleaseToUploadText" xml:space="preserve">
-    <value>Largue para carregar texto</value>
+    <value>Solte para enviar texto</value>
   </data>
   <data name="MainWindow_RemoteDeleteFailed" xml:space="preserve">
     <value>Falha ao excluir o item remotamente.</value>
@@ -2061,10 +2061,10 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Texto</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>O texto largado aqui será carregado pelo ShareX.</value>
+    <value>O texto solto aqui será enviado pelo ShareX.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
-    <value>Ficheiro de miniatura</value>
+    <value>Arquivo de miniatura</value>
   </data>
   <data name="MainWindow_ThumbnailImage" xml:space="preserve">
     <value>Imagem em miniatura</value>
@@ -2079,7 +2079,7 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Cortar vídeo...</value>
   </data>
   <data name="MainWindow_UploadSelectedFile" xml:space="preserve">
-    <value>Carregar ficheiro selecionado</value>
+    <value>Enviar arquivo selecionado</value>
   </data>
   <data name="MainWindow_Url" xml:space="preserve">
     <value>URL</value>
@@ -2112,10 +2112,10 @@ Por favor, selecione um atalho diferente ou feche o programa conflituoso e reabr
     <value>Fixar na tela</value>
   </data>
   <data name="Program_Run_Unable_to_create_folder_" xml:space="preserve">
-    <value>Não foi possivel criar pasta:</value>
+    <value>Não foi possível criar a pasta:</value>
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
-    <value>Não foi possivel acessar "{0}".
+    <value>Não foi possível acessar "{0}".
 Por favor, execute o ShareX como administrador para mudar a pasta de destino.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
@@ -2345,10 +2345,10 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Boas-vindas ao ShareX</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
-    <value>Deseja adicionar o carregador personalizado "{0}"?</value>
+    <value>Deseja adicionar o uploader personalizado "{0}"?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Confirmação de carregador personalizado</value>
+    <value>ShareX - Confirmação de uploader personalizado</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>O arquivo não existe:
@@ -2361,7 +2361,7 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Configure um uploader Amazon S3, FTP, FTPS ou SFTP nas configurações de destino antes de abrir o navegador de armazenamento remoto.</value>
   </data>
   <data name="TaskHelpers_SetActiveCustomUploaderConfirmation" xml:space="preserve">
-    <value>Deseja definir "{0}" como carregador personalizado ativo para {1}?</value>
+    <value>Deseja definir "{0}" como uploader personalizado ativo para {1}?</value>
   </data>
   <data name="TaskHelpers_ToggleHotkeys_Hotkeys_disabled_" xml:space="preserve">
     <value>Atalhos desativados.</value>
@@ -2577,7 +2577,7 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Sons personalizados</value>
   </data>
   <data name="TaskSettingsWindow_CustomUploader" xml:space="preserve">
-    <value>Carregador personalizado:</value>
+    <value>Uploader personalizado:</value>
   </data>
   <data name="TaskSettingsWindow_CustomizeToolbarWithEllipsis" xml:space="preserve">
     <value>Personalizar barra de ferramentas...</value>
@@ -2946,7 +2946,7 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Substituir configurações de captura</value>
   </data>
   <data name="TaskSettingsWindow_OverrideDefaultCustomUploader" xml:space="preserve">
-    <value>Substituir carregador personalizado padrão</value>
+    <value>Substituir uploader personalizado padrão</value>
   </data>
   <data name="TaskSettingsWindow_OverrideDefaultFTPAccount" xml:space="preserve">
     <value>Substituir conta FTP padrão</value>
@@ -3252,13 +3252,13 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Envio de texto</value>
   </data>
   <data name="TaskSettingsWindow_Uploader" xml:space="preserve">
-    <value>Carregador:</value>
+    <value>Uploader:</value>
   </data>
   <data name="TaskSettingsWindow_UploaderAccounts" xml:space="preserve">
-    <value>Contas de carregadores</value>
+    <value>Contas de uploaders</value>
   </data>
   <data name="TaskSettingsWindow_UploaderFilters" xml:space="preserve">
-    <value>Filtros de carregador</value>
+    <value>Filtros de uploader</value>
   </data>
   <data name="TaskSettingsWindow_UseAfterCaptureTasksDuringFileUpload" xml:space="preserve">
     <value>Usar tarefas após a captura durante o envio de arquivos</value>
@@ -3436,7 +3436,7 @@ Deseja interromper a gravação de tela ativa?</value>
     <value>Erro de {0}</value>
   </data>
   <data name="WorkerTask_GetInvalidConfigResult__0__configuration_is_invalid_or_missing__Please_check__Destination_settings__window_to_configure_it_" xml:space="preserve">
-    <value>Configuração de {0} está inválida ou faltando. Por favor reconfigure o destino novamente.</value>
+    <value>A configuração de {0} está inválida ou ausente. Por favor, reconfigure o destino novamente.</value>
   </data>
   <data name="WouldYouLikeToEnableImageEffects" xml:space="preserve">
     <value>Gostaria de ativar os efeitos de imagem?
@@ -3444,7 +3444,7 @@ Deseja interromper a gravação de tela ativa?</value>
 Você pode desativar posteriormente no menu "Tarefas após a captura".</value>
   </data>
   <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
-    <value>Would you like to retry clipboard envio?</value>
+    <value>Gostaria de tentar enviar pela área de transferência novamente?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
     <value>Seu software antivírus ou o recurso de acesso controlado a pastas no Windows podem estar bloqueando o ShareX.</value>
